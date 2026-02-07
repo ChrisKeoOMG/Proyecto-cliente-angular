@@ -1,0 +1,372 @@
+    .seccion-servicio {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem; 
+    margin-top: -4rem; 
+    }
+
+
+    .Titulo h1 {
+    color: white;
+    text-align: center;
+    padding: 3rem 2rem;
+    font-size: 2.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    }
+
+
+    .subtit h2 {
+    text-align: center;
+    font-size: 2rem; 
+    margin: 4rem 0 2rem; 
+    color: #193c58;
+    border-bottom: 2px solid #ddd; 
+    padding-bottom: 10px;
+    max-width: 400px; 
+    margin-left: auto;
+    margin-right: auto;
+    }
+
+    .txtInfo p {
+    max-width: 1300px;
+    margin: 0 auto 3rem;
+    text-align: justify; 
+    line-height: 1.8;
+    font-size: 1.2rem;
+    color: #222;
+    }
+
+
+    .bloque-doble {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    margin: 3rem auto;
+    }
+
+    .bloque {
+    text-align: center;
+    }
+
+
+    .bloque ul,
+    .txtInfo ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: fit-content; 
+    text-align: left;
+    }
+
+    .bloque ul li,
+    .txtInfo ul li {
+    margin-bottom: 15px;
+    padding-left: 25px; 
+    position: relative;
+    font-size: 1.2rem;
+    color: #333;
+    }
+
+    .bloque ul li::before,
+    .txtInfo ul li::before {
+    content: "•"; 
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #193c58; 
+    font-size: 1.5rem; 
+    line-height: 1;
+    font-weight: bold;
+    }
+
+    .politica {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    margin-top: 4rem;
+    }
+
+    .politica ul.txtInfo { 
+    margin: 0;
+    max-width: 100%; 
+    font-size: 1.2rem;
+    }
+
+    .seccion-servicio li{
+        color: #444;
+    }
+
+    .seccion-servicio img{
+        width: 100%;
+        border-radius: 10px; 
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease; 
+    }
+    .seccion-servicio img:hover {
+        transform: scale(1.03); 
+    }
+
+    .politica img {
+    max-width: 100%; 
+    height: auto;
+    margin: 0 auto;
+    display: block;
+    border-radius: 8px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+    }
+
+    .seccion-contacto {
+    background-color: #f4f6f8;
+    padding: 4rem 1.5rem;
+    display: flex;
+    justify-content: center;
+    }
+
+
+    .contacto-card {
+    background: #ffffff;
+    max-width: 900px;
+    width: 100%;
+    padding: 3rem 2rem;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+
+    .seccion-contacto h3 {
+    font-size: 2.2rem;
+    color: #193c58;
+    margin-bottom: 1.2rem;
+    }
+
+
+    .seccion-contacto p {
+    font-size: 1.1rem;
+    color: #222;
+    max-width: 700px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.7;
+    }
+
+
+    .contenedor-botones {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    }
+
+    .boton-contacto {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 34px;
+    border-radius: 10px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+    }
+
+
+    .boton-whatsapp {
+    background-color: #25D366;
+    color: #ffffff;
+    }
+
+    .boton-whatsapp:hover {
+    background-color: #1ebe5d;
+    transform: translateY(-3px);
+    }
+
+
+    .boton-gmail {
+    background-color: #193c58;
+    color: #ffffff;
+    }
+
+    .boton-gmail:hover {
+    background-color: #0f2f47;
+    transform: translateY(-3px);
+    }
+
+
+    .nota-confianza {
+    display: block;
+    margin-top: 2.5rem;
+    font-size: 0.95rem;
+    color: #777;
+    letter-spacing: 0.5px;
+    }
+
+    @media (max-width: 435px) {
+    .contenedor-botones {
+        flex-direction: column;
+    }
+
+    .boton-contacto {
+        width: 100%;
+    }
+
+    .bloque {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .seccion-contacto h3 {
+        font-size: 1.8rem;
+    }
+
+    .seccion-servicio img {
+        margin: 0 auto;
+        display: block;
+    }
+
+    .seccion-contacto {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .txtInfo {
+        margin-left: 0;
+        padding: 0 1rem;
+    }
+
+    .seccion-servicio h2 {
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+    }
+
+    .Titulo h1 {
+        font-size: 1.6rem;
+        padding: 2rem 1rem;
+        letter-spacing: 1px;
+    }
+
+    .seccion-servicio {
+        padding: 2rem 1rem;
+        margin-top: -1.5rem;
+    }
+
+    .subtit h2 {
+        font-size: 1.2rem;
+        text-align: center !important;
+
+    }
+    .seccion-servicio h2 {
+   
+        margin-right: auto;
+        text-align: center;
+    }
+
+    .seccion-servicio{
+        margin-left: 0.3rem !important;
+        margin-top: -1.5rem;
+    }
+
+    .txtInfo p {
+        font-size: 1rem;
+        line-height: 1.7;
+        text-align: left;
+        margin-bottom: 2rem;
+    }
+
+    .bloque-doble {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin: 2rem auto;
+    }
+
+    .bloque ul li,
+    .txtInfo ul li {
+        font-size: 1rem;
+        padding-left: 22px;
+    }
+
+    .politica {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-top: 1rem;
+    }
+
+    .politica ul.txtInfo li {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    .seccion-contacto {
+        padding: 3rem 1rem;
+    }
+
+    .seccion-contacto p {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .contenedor-botones {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .boton-contacto {
+        width: 100%;
+        padding: 14px;
+        font-size: 1rem;
+    }
+}
+
+
+    @media (max-width: 768px) {
+    .bloque-doble,
+    .politica {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .subtit h2 {
+        font-size: 1.6rem;
+        max-width: 90%;
+    }
+
+        .Titulo h1 {
+        font-size: 1.8rem;
+        padding: 2rem 1rem;
+    }
+
+    .bloque {
+        text-align: center;
+    }
+    
+    .bloque ul,
+    .txtInfo ul {
+        text-align: left;
+        margin: 0 auto;
+        
+    }
+    
+    .bloque ul li,
+    .txtInfo ul li {
+        padding-left: 25px; 
+    }
+
+    .bloque ul li::before,
+    .txtInfo ul li::before {
+        display: block;
+    }
+    .seccion-servicio {
+        padding: 2rem 1rem; 
+        margin-top: -2rem; 
+        margin-left: -1rem;
+    }
+    .seccion-contacto{
+        padding: 3rem 1rem;
+    }
+    
+    }
+

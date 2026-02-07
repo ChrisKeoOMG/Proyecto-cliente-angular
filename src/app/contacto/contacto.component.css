@@ -1,0 +1,119 @@
+.contacto-box {
+  max-width: 1200px;
+  margin: 4rem auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+/* BLOQUE IZQUIERDO */
+.contacto-info {
+  background: #f3f5f7;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.info-item svg {
+  width: 38px;
+  height: 38px;
+  color: #193c58;
+}
+
+
+.info-item p {
+  margin: 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.contacto-cta {
+  background: #193c58;
+  color: white;
+  padding: 3.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contacto-cta h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.contacto-cta p {
+  font-size: 1.05rem;
+  opacity: 0.9;
+  margin-bottom: 2.5rem;
+  transition: color 0.3s ease;
+}
+
+.info-item p{
+    transition: color 0.3s ease;
+    color: #222;
+}
+
+.info-item p:hover{
+  color: #00d0ff;
+}
+
+
+
+.botones-contacto {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn.whatsapp {
+  background: #25d366;
+  color: white;
+}
+
+.btn.llamada {
+  background: white;
+  color: #193c58;
+}
+
+.btn.correo {
+  background: #007bff;
+  color: white;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .contacto-box {
+    grid-template-columns: 1fr;
+  }
+
+  .contacto-cta {
+    text-align: center;
+  }
+
+  .botones-contacto {
+    justify-content: center;
+  }
+}
